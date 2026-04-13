@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+.venv/
+venv/
+ENV/
+env/
+
+# Secrets / local env
+.env
+.env.*
+!.env.example
+
+# IDE / OS
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+
+# Runtime artifacts (generated episodes, mp3, logs)
+artifacts/
+*.mp3
+*.wav
+*.aac
+*.m4a
+
+# Jupyter / tooling
+.ipynb_checkpoints/
